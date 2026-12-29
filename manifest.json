@@ -1,0 +1,28 @@
+[
+  {
+    "guid": "6f0c0f0e-5f0b-4d0e-9b43-3b0f6a1c7d52",
+    "name": "Join Links",
+    "description": "Pick a person and get a link. They open it, tap once, and the app has your server and is signed in.",
+    "overview": "One-time links that add your server and sign one person in",
+    "owner": "Nightreel",
+    "category": "Authentication",
+    "versions": [
+      {
+        "version": "0.1.0.12",
+        "changelog": "Early test version.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/nightreel/join-links/releases/download/v0.1.0/join-links_0.1.0.12.zip",
+        "checksum": "dab6bc367d73b5a9498347af0bb51ccd",
+        "timestamp": "2026-12-29T23:07:18Z"
+      },
+      {
+        "version": "0.1.0.10",
+        "changelog": "Early test version.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/nightreel/join-links/releases/download/v0.1.0/join-links_0.1.0.10.zip",
+        "checksum": "38bcee1e1ca22901f53632827107b639",
+        "timestamp": "2026-12-29T23:07:18Z"
+      }
+    ]
+  }
+]

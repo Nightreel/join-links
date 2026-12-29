@@ -1,0 +1,53 @@
+<div id="JoinLinksPage" data-role="page" class="page type-interior pluginConfigurationPage" data-title="Join Links" data-controller="__plugin/JoinLinksPage.js" data-require="emby-input,emby-button,emby-select">
+  <div data-role="content">
+    <div class="content-primary">
+      <h2 class="sectionTitle">Make a link</h2>
+      <p>A link adds this server to the app and signs one person in. It works once. Send it to that person only: whoever opens it first gets in.</p>
+      <form class="jl-make">
+        <div class="selectContainer">
+          <label class="selectLabel" for="jlPerson">Person</label>
+          <select is="emby-select" id="jlPerson" class="emby-select-withcolor emby-select" required></select>
+          <div class="fieldDescription">Administrators and accounts that are switched off are not in this list. A new person needs an account first (Dashboard, Users).</div>
+        </div>
+        <div class="selectContainer">
+          <label class="selectLabel" for="jlHours">The link works for</label>
+          <select is="emby-select" id="jlHours" class="emby-select-withcolor emby-select">
+            <option value="1">1 hour</option>
+            <option value="24" selected>24 hours</option>
+            <option value="168">7 days</option>
+          </select>
+        </div>
+        <p class="jl-nopass" hidden>This account has no password, so anyone who knows its name can sign in. Making the link gives it a long random one. You can set another later.</p>
+        <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Make a link</span></button>
+      </form>
+      <p class="jl-status" role="status" aria-live="polite"></p>
+      <div class="jl-made" hidden>
+        <h3 class="jl-for"></h3>
+        <div class="inputContainer">
+          <label class="inputLabel" for="jlLink">Copy it now. It is shown only this once.</label>
+          <input id="jlLink" type="text" readonly class="emby-input" />
+        </div>
+        <button is="emby-button" type="button" class="raised emby-button jl-copy"><span>Copy</span></button>
+        <div class="jl-square" style="margin: 1em 0"></div>
+      </div>
+
+      <h2 class="sectionTitle">Links</h2>
+      <div class="jl-list"></div>
+
+      <h2 class="sectionTitle">Settings</h2>
+      <form class="jl-settings">
+        <div class="inputContainer">
+          <label class="inputLabel" for="jlAddress">This server's address, as people reach it</label>
+          <input id="jlAddress" type="url" class="emby-input" required placeholder="https://media.example.org" />
+          <div class="fieldDescription">It starts with https://. A home network address (a number such as 192.168.1.20, or a name ending in .local) may start with http://, but then links work only at home, and not in a web browser.</div>
+        </div>
+        <div class="inputContainer">
+          <label class="inputLabel" for="jlPageUrl">The page a link opens</label>
+          <input id="jlPageUrl" type="url" class="emby-input" required />
+          <div class="fieldDescription">Nightreel's page, unless you use another app that reads these links. The secret part of a link stands after the # and is not sent to that page's website.</div>
+        </div>
+        <button is="emby-button" type="submit" class="raised block emby-button"><span>Save</span></button>
+      </form>
+    </div>
+  </div>
+</div>
