@@ -34,11 +34,11 @@ This is not a Jellyfin project product. Jellyfin is a project of its own: https:
 
 ## Build and test
 
-    ./build.sh                                    # out/net9.0 for Jellyfin 10.11, out/net10.0 for Jellyfin 12
+    sh build.sh                                  # out/net9.0 for Jellyfin 10.11, out/net10.0 for Jellyfin 12
     dotnet test tests/Unit
     python3 pack.py v0.1.0                        # the zips of a release, and manifest.json
     node tests/live/install.mjs <manifest address>  # installs from a repository, as an owner does
-    tests/live/run.sh                             # needs Docker and Node: every rule, on real throwaway servers of both versions
+    sh tests/live/run.sh                          # needs Docker and Node: every rule, on real throwaway servers of both versions
     node tests/live/page.mjs http://127.0.0.1:18096 out/page     # the owner's page (needs Playwright)
 
 ## Licence
